@@ -1,0 +1,11 @@
+{
+  "name": "bomb_royale",
+  "private": true,
+  "description": "Run server and client",
+  "scripts": {
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "dev": "npm run server & npm run client"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "shared",
+  "version": "1.0.0",
+  "type": "module",
+  "exports": {
+    "./map/MapEngine": "./map/MapEngine.ts",
+    "./constants": "./constants.ts",
+    "./types": "./types.ts"
+  }
+}
